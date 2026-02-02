@@ -1,0 +1,14 @@
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.GeneratedMSBuildEditorConfig.editorconfig
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.AssemblyInfoInputs.cache
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.AssemblyInfo.cs
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.csproj.CoreCompileInputs.cache
+E:\vs_project\3D\3D\bin\Debug\net8.0\3D.exe
+E:\vs_project\3D\3D\bin\Debug\net8.0\3D.deps.json
+E:\vs_project\3D\3D\bin\Debug\net8.0\3D.runtimeconfig.json
+E:\vs_project\3D\3D\bin\Debug\net8.0\3D.dll
+E:\vs_project\3D\3D\bin\Debug\net8.0\3D.pdb
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.dll
+E:\vs_project\3D\3D\obj\Debug\net8.0\refint\3D.dll
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.pdb
+E:\vs_project\3D\3D\obj\Debug\net8.0\3D.genruntimeconfig.cache
+E:\vs_project\3D\3D\obj\Debug\net8.0\ref\3D.dll
